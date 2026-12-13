@@ -1,0 +1,5 @@
+name: MineCloud-Paper
+version: '${project.version}'
+main: de.thephoenixpixel.minecloudpaper.MineCloud_Paper
+api-version: '1.21'
+load: STARTUP
